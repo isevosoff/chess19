@@ -87,7 +87,7 @@ function renderHeader() {
 
   document.getElementById("header").innerHTML = `
     <div class="bar">
-      <a class="logo" href="index.html"><img src="logo.png" alt="Главная"></a>
+      <a class="logo" href="index.html"><img src="logo.png" alt="" onerror="this.outerHTML='<span>♞ Шахматы</span>'"></a>
       <nav>
         <a href="index.html#tournaments" id="btn-tournaments">турниры</a>
         ${userPart}
