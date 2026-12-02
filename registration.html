@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Регистрация</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="header"></div>
+
+  <div class="page reg">
+    <div class="window">
+      <img src="mail.png" alt="Почта">
+      <h2>Регистрация</h2>
+      <div class="text">
+        <!-- ТЕКСТ ИНСТРУКЦИИ: замените на свой -->
+        <p>Регистрация на сайте закрыта для всех, кроме приглашённых участников. Чтобы получить аккаунт:</p>
+        <ol>
+          <li>Напишите письмо на адрес <b id="contact-email"></b>.</li>
+          <li>Укажите в письме свои имя и фамилию и желаемый логин.</li>
+          <li>Администратор создаст аккаунт и отправит вам пароль.</li>
+          <li>Нажмите «вход», введите логин и пароль, затем заполните свой профиль.</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="config.js"></script>
+  <script src="common.js"></script>
+  <script>
+    initPage();
+    document.getElementById("contact-email").textContent = CONTACT_EMAIL;
+  </script>
+</body>
+</html>

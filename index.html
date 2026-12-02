@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Шахматные турниры</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="header"></div>
+
+  <section class="intro">
+    <h1>Шахматные турниры</h1>
+    <p>Турниры нашего клуба: предстоящие, текущие и завершённые.</p>
+  </section>
+
+  <section id="tournaments" class="window-screen">
+    <div class="window">
+      <div class="window-title">
+        <span>Турниры</span>
+        <span id="admin-actions"></span>
+      </div>
+      <div id="tournament-list">Загрузка...</div>
+    </div>
+  </section>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="config.js"></script>
+  <script src="common.js"></script>
+  <script src="home.js"></script>
+</body>
+</html>

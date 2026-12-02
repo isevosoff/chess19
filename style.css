@@ -1,0 +1,60 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; background: #f3f3f3; color: #222; }
+a { color: #1a5fb4; }
+
+/* Шапка */
+#header { position: sticky; top: 0; z-index: 10; background: #2b2b2b; }
+.bar { display: flex; align-items: center; justify-content: space-between; padding: 6px 14px; }
+.bar .logo img { height: 40px; display: block; }
+.bar nav { display: flex; gap: 6px; flex-wrap: wrap; justify-content: flex-end; }
+.bar nav a { color: #fff; text-decoration: none; padding: 8px 12px; border-radius: 4px; }
+.bar nav a:hover { background: #444; }
+
+.intro { padding: 30px 14px; text-align: center; }
+.page { max-width: 1000px; margin: 0 auto; padding: 14px; }
+
+/* Окно с турнирами на весь экран */
+.window-screen { min-height: calc(100vh - 54px); padding: 14px; scroll-margin-top: 54px; }
+.window { background: #fff; border: 1px solid #ccc; border-radius: 6px; padding: 14px; margin-bottom: 14px; }
+.window-screen .window { min-height: calc(100vh - 82px); margin-bottom: 0; }
+.window-title { font-size: 20px; font-weight: bold; margin-bottom: 10px; display: flex; justify-content: space-between; align-items: center; }
+
+table { border-collapse: collapse; width: 100%; }
+th, td { border-bottom: 1px solid #e2e2e2; padding: 8px; text-align: left; }
+th { background: #f0f0f0; }
+table.grid td, table.grid th { text-align: center; white-space: nowrap; }
+table.grid td.name, table.grid th.name { text-align: left; }
+.scroll { overflow-x: auto; }
+
+.badge { padding: 2px 8px; border-radius: 10px; font-size: 12px; color: #fff; }
+.badge.ongoing { background: #2e8b57; }
+.badge.upcoming { background: #1a5fb4; }
+.badge.finished { background: #777; }
+
+/* Формы и кнопки */
+button, input, select, textarea { font: inherit; padding: 7px 10px; border: 1px solid #bbb; border-radius: 4px; background: #fff; }
+button { cursor: pointer; background: #2b2b2b; color: #fff; border-color: #2b2b2b; }
+button:hover { background: #444; }
+button.danger { background: #b3261e; border-color: #b3261e; }
+button.small { padding: 3px 8px; font-size: 13px; }
+label { display: block; margin: 8px 0; }
+label input, label select, label textarea { display: block; width: 100%; margin-top: 3px; }
+.row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin: 8px 0; }
+.error { color: #b3261e; min-height: 20px; }
+.meta { color: #666; margin-bottom: 10px; }
+
+.tabs { display: flex; gap: 4px; flex-wrap: wrap; margin-bottom: 8px; }
+.tab { background: #ddd; color: #222; border-color: #ddd; }
+.tab.active { background: #2b2b2b; color: #fff; border-color: #2b2b2b; }
+.admin-box { background: #fff8e1; border: 1px solid #e6d28a; border-radius: 6px; padding: 10px; margin: 10px 0; }
+
+/* Модальное окно */
+.overlay { position: fixed; inset: 0; background: rgba(0, 0, 0, 0.5); z-index: 100; display: flex; align-items: center; justify-content: center; padding: 14px; }
+.modal { background: #fff; border-radius: 6px; padding: 20px; width: 100%; max-width: 340px; position: relative; }
+.modal h3 { margin-top: 0; }
+.modal .close { position: absolute; top: 6px; right: 6px; background: none; color: #444; border: none; font-size: 22px; }
+
+/* Регистрация */
+.reg { text-align: center; }
+.reg img { max-width: 220px; width: 60%; }
+.reg .text { text-align: left; max-width: 600px; margin: 0 auto; line-height: 1.5; }
