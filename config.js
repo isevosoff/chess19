@@ -1,6 +1,6 @@
 // Настройки сайта. Значения берутся в Supabase: Project Settings -> API
-const SUPABASE_URL = "https://ВАШ-ПРОЕКТ.supabase.co";
-const SUPABASE_ANON_KEY = "ВАШ_ANON_PUBLIC_КЛЮЧ";
+const SUPABASE_URL = "https://dmzegfovkvfgrqdohjtf.supabase.co";
+const SUPABASE_ANON_KEY = "sb_publishable_Nq23GmFpvO7GFsDuBdcX2g_AYyoiXvF";
 
 // Логин игрока превращается в email: логин@LOGIN_DOMAIN
 // Письма на этот адрес не отправляются, домен может быть любым
